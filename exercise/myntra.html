@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="myntra.css">
+</head>
+<body>
+    <button class="add-to-bag" onclick="cartcount=cartcount+1;
+    document.querySelector('#cart-summary').innerHTML=`Your bag has ${cartcount} items`;">Add to bag</button>
+    <button class="wishlist" onclick="cartcount=cartcount-1;
+    document.querySelector('#cart-summary').innerHTML=`Your bag has ${cartcount} items`;">❤️Wishlist</button>
+    <button class="add-to-bag" onclick="cartcount+=2;document.querySelector('#cart-summary').innerHTML=`Your bag has ${cartcount} items`;">Add 1+1 sale item</button>
+    <h1 id="cart-summary"></h1>
+    <script>
+        let cartcount=0;
+        document.querySelector('#cart-summary').innerHTML=`Your bag has ${cartcount} items`;
+    </script>
+</body>
+</html>
